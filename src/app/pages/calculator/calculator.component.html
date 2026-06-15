@@ -1,28 +1,44 @@
-<div class="calc">
-  <div class="display" aria-live="polite">{{ display() || '0' }}</div>
+<div class="calc-shell">
+  <div class="top-bar">
+    <div class="window-dots">
+      <span class="dot red"></span>
+      <span class="dot yellow"></span>
+      <span class="dot dark"></span>
+    </div>
+    <div class="top-icons">
+      <div class="icon">▦</div>
+      <div class="icon">🧮</div>
+    </div>
+  </div>
 
-  <div class="keys">
-    <button (click)="clear()" class="span2">C</button>
-    <button (click)="backspace()">⌫</button>
-    <button (click)="append('/')">÷</button>
+  <div class="calc">
+    <div class="display" aria-live="polite">{{ displayFormatted() }}</div>
 
-    <button (click)="append('7')">7</button>
-    <button (click)="append('8')">8</button>
-    <button (click)="append('9')">9</button>
-    <button (click)="append('*')">×</button>
+    <div class="keys">
+      <button class="btn btn-ghost" (click)="backspace()">⌫</button>
+      <button class="btn btn-secondary" (click)="clear()">AC</button>
+      <button class="btn btn-secondary" (click)="percent()">%</button>
+      <button class="btn btn-operator" (click)="append('/')">÷</button>
 
-    <button (click)="append('4')">4</button>
-    <button (click)="append('5')">5</button>
-    <button (click)="append('6')">6</button>
-    <button (click)="append('-')">−</button>
+      <button class="btn btn-ghost" (click)="append('7')">7</button>
+      <button class="btn btn-ghost" (click)="append('8')">8</button>
+      <button class="btn btn-ghost" (click)="append('9')">9</button>
+      <button class="btn btn-operator" (click)="append('*')">×</button>
 
-    <button (click)="append('1')">1</button>
-    <button (click)="append('2')">2</button>
-    <button (click)="append('3')">3</button>
-    <button (click)="append('+')">+</button>
+      <button class="btn btn-ghost" (click)="append('4')">4</button>
+      <button class="btn btn-ghost" (click)="append('5')">5</button>
+      <button class="btn btn-ghost" (click)="append('6')">6</button>
+      <button class="btn btn-operator" (click)="append('-')">−</button>
 
-    <button (click)="append('0')" class="span2">0</button>
-    <button (click)="append('.')">.</button>
-    <button (click)="evaluate()">=</button>
+      <button class="btn btn-ghost" (click)="append('1')">1</button>
+      <button class="btn btn-ghost" (click)="append('2')">2</button>
+      <button class="btn btn-ghost" (click)="append('3')">3</button>
+      <button class="btn btn-operator" (click)="append('+')">+</button>
+
+      <button class="btn btn-ghost" (click)="toggleSign()">+/-</button>
+      <button class="btn btn-ghost btn-zero" (click)="append('0')">0</button>
+      <button class="btn btn-ghost" (click)="append(',')">,</button>
+      <button class="btn btn-operator" (click)="evaluate()">=</button>
+    </div>
   </div>
 </div>

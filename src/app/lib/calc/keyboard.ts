@@ -5,7 +5,8 @@ export function mapKeyToAction(key: string): CalcKey | null {
   if (key === 'Backspace') return 'Backspace';
   if (key === 'Escape') return 'Escape';
   if (/^[0-9]$/.test(key)) return key as CalcKey;
-  if (key === '.' ) return '.';
+  // Accept both dot and comma on keyboard as decimal
+  if (key === '.' || key === ',') return '.';
   if (key === '+' || key === '-' || key === '*' || key === '/') return key as CalcKey;
   return null;
 }
