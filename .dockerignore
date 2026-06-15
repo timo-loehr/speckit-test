@@ -1,0 +1,17 @@
+# Docker ignore patterns
+node_modules/
+.git/
+Dockerfile*
+*.log
+.env*
+dist/
+build/
+coverage/
+.vscode/
+.idea/
+npm-debug.log
+yarn-error.log
+
+# OS
+.DS_Store
+Thumbs.db

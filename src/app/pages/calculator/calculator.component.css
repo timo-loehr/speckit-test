@@ -1,0 +1,10 @@
+.calc{max-width:360px;margin:1rem auto;padding:1rem;border-radius:8px;background:#f7f7f7}
+.display{height:3rem;background:#111;color:#fff;font-size:1.5rem;padding:0.5rem;border-radius:4px;margin-bottom:0.5rem;display:flex;align-items:center;justify-content:flex-end;padding-right:0.75rem}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:0.5rem}
+
+button:focus{outline:3px solid rgba(0,123,255,0.25);outline-offset:2px}
+
+@media (max-width:420px){
+	.calc{max-width:100%;padding:0.75rem}
+	button{padding:1rem;font-size:1.125rem}
+}

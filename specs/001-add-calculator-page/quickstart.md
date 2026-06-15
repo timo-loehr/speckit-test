@@ -20,3 +20,17 @@ Validation scenarios
 - Open `/calculator` and perform `2 + 2 =` → expect `4`.
 - Test keyboard flow: type `5*3` and press `Enter` → expect `15`.
 - Test division by zero: `5/0` + `Enter` → expect friendly error message.
+
+Additional commands
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run unit tests (Vitest):
+
+```bash
+npx vitest run
+```
